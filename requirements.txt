@@ -1,0 +1,8 @@
+yfinance~=0.2.65
+matplotlib~=3.10.5
+torch~=2.8.0
+pandas~=2.3.1
+Flask~=3.1.1
+transformers~=4.55.2
+dotenv~=0.9.9
+python-dotenv~=1.1.1
